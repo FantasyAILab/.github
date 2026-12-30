@@ -1,0 +1,38 @@
+name: Bug report · 问题反馈
+description: Help us reproduce unexpected behavior. 帮助我们复现问题。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For suspected vulnerabilities, follow the project's security policy. Remove secrets and personal data before posting.
+        如涉及安全漏洞，请按项目安全政策私下报告。发布前请移除密钥和个人信息。
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment · 版本与环境
+      description: Include the release or commit and relevant OS, browser or runtime.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · 复现步骤
+      description: Start with the smallest example you can share.
+      placeholder: |
+        1. Open …
+        2. Run …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior · 预期结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior · 实际结果
+      description: Include any relevant error messages or screenshots with sensitive details removed.
+    validations:
+      required: true

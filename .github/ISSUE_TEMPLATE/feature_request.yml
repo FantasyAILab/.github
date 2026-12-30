@@ -1,0 +1,22 @@
+name: Feature request · 功能建议
+description: Suggest a new capability or improvement. 提出新功能或改进建议。
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Use case · 使用场景
+      description: What are you trying to do? Where do you get stuck?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome · 期望效果
+      description: Walk us through an example of how this would work.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds · 替代方案
+      description: What have you tried so far? Omit private information and credentials.
