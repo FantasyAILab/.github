@@ -1,7 +1,4 @@
-<picture>
-  <source srcset="/profile/assets/fantasyailab-banner.png">
-  <img src="profile/assets/fantasyailab-banner.png" alt="FantasyAI Lab — Let AI reach everyone" width="100%">
-</picture>
+<img src="profile/assets/fantasyailab-banner.png" alt="FantasyAI Lab — Let AI reach everyone" width="100%">
 
 <p align="center">
   <a href="#fantasyai-lab">English</a> · <a href="#简体中文">简体中文</a> · <a href="https://fantasyailab.com/">Website</a> · <a href="mailto:leejavalife@gmail.com">Contact</a>
