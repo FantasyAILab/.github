@@ -1,6 +1,6 @@
 # FantasyAI Lab on GitHub
 
-[profile/README.md](profile/README.md) is the bilingual introduction on the [FantasyAILab organization page](https://github.com/FantasyAILab). Its [banner](profile/assets/fantasyailab-banner.png) lives in `profile/assets/`.
+[profile/README.md](profile/README.md) is the introduction on the [FantasyAILab organization page](https://github.com/FantasyAILab). Its [banner](profile/assets/fantasyailab-banner.png) lives in `profile/assets/`.
 
 This repository also provides [community defaults](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file) for projects without their own equivalents.
 
