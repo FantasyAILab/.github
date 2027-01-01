@@ -14,10 +14,10 @@ We build AI products and open-source tools for writers, families and developers.
 
 | Project | What you can do | Tech & keywords |
 | --- | --- | --- |
-| [capydown](https://github.com/FantasyAILab/capydown) | Write Markdown on your desktop, preview the layout and copy a formatted article into WeChat. | TypeScript · Electron · CodeMirror |
+| [Capydown](https://github.com/FantasyAILab/Capydown) | **Just write.** Edit local Markdown files with live formatting or use Smart Dictation to turn speech into Markdown. Copy to WeChat or export to PDF, Word, HTML or PNG. | TypeScript · Electron · CodeMirror |
 | [hepha-skill](https://github.com/FantasyAILab/hepha-skill) | Let a coding agent split a large requirement into small changes, each with a record of tests and reviews. | JavaScript · Agent skill · Zero-dependency CLI |
 | [sidonie](https://github.com/FantasyAILab/sidonie) | Help your child review a lesson or annotate a paper of your own. This local-first browser app uses your own API key. | TypeScript · React · BYOK |
-| [f4code](https://github.com/FantasyAILab/f4code) | Run multiple coding agents with your existing subscriptions or local models. Follow the same threads on desktop, web and mobile. | TypeScript · Electron · React Native |
+| [F4Code](https://github.com/FantasyAILab/F4Code) | Run and switch between coding agents in one interface using your own subscriptions or local models. Connect to local or remote agents from desktop, web or mobile. | TypeScript · Electron · React Native |
 
 ## What we do
 
